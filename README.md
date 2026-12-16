@@ -1,6 +1,13 @@
 # TextPin
 
-TextPin is a macOS menu bar app for translating, editing and explaining selected text.
+TextPin is a macOS menu bar app that translates, edits and explains selected text. Select a phrase in the app you're using and press <kbd>Control</kbd> + <kbd>Option</kbd> + <kbd>T</kbd>.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/suggestion.png">
+  <img src="docs/textpin.gif" width="640" alt="TextPin suggests changing I am agree to I agree in a draft. Replace changes only the selected words and leaves the explanation in TextPin.">
+</picture>
+
+Choose **Replace** to change the selection in place, or **Copy** to use the suggestion elsewhere. The explanation stays in TextPin.
 
 ## Install
 
@@ -8,7 +15,11 @@ Download the TextPin ZIP from [Releases](https://github.com/vlaloban/textpin/rel
 
 Launch TextPin and open its settings from the menu bar. Enable Accessibility to read and replace selections. Choose native and work languages, then choose a provider. ChatGPT requires Codex CLI, and Claude requires Claude Code. An OpenAI-compatible API works without either command-line tool. API keys are stored in the macOS Keychain.
 
-Select text and press Control + Option + T. The shortcut is customizable. Copy and Replace use only the suggested text. Explanations stay in the panel.
+## Settings
+
+In **General**, set your shortcut and model. Choose your native language for explanations and your work language for translations.
+
+<img src="docs/settings.png" width="548" alt="TextPin settings with Spanish explanations, English translations and Claude Sonnet connected.">
 
 ## What gets sent
 
