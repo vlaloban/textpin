@@ -1,0 +1,16 @@
+.DS_Store
+.build/
+dist/
+*.app/
+*.zip
+*.log
+.env*
+*.p12
+*.p8
+*.key
+*.pem
+*.mobileprovision
+*.provisionprofile
+*.xcuserstate
+xcuserdata/
+__pycache__/
