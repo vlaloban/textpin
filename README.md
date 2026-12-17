@@ -7,7 +7,7 @@ TextPin is a macOS menu bar app that translates, edits and explains selected tex
   <img src="docs/textpin.gif" width="640" alt="TextPin suggests changing I am agree to I agree in a draft. Replace changes only the selected words and leaves the explanation in TextPin.">
 </picture>
 
-Choose **Replace** to change the selection in place, or **Copy** to use the suggestion elsewhere. The explanation stays in TextPin.
+Choose **Replace** to change the selection in place, or **Copy** to use the suggestion elsewhere. Both buttons use the text shown under **Copy / Replace**, including any spaces around the selection. The explanation stays in TextPin.
 
 ## Install
 
@@ -17,7 +17,7 @@ Launch TextPin and open its settings from the menu bar. Enable Accessibility to 
 
 ## Settings
 
-In **General**, set your shortcut and model. Choose your native language for explanations and your work language for translations.
+In **General**, set your shortcut and model. Choose your native and work languages. **Translate** detects which of the two you selected and translates into the other. Explanations use your native language.
 
 <img src="docs/settings.png" width="548" alt="TextPin settings with Spanish explanations, English translations and Claude Sonnet connected.">
 
